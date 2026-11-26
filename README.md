@@ -3,7 +3,7 @@
 
 
 ## <h3 align="center">Things I focus on </h3> 
-- Vue / React / Next / Electron / React-native / Nuxt / Mini-Program / Uniapp
+- Vue / React / Next / Electron / React-Native / Nuxt / Mini-Program / Uniapp
 - Vite / Webpack / Rollup
 - Typescript / JavaScript / Nodejs / Java / Go / Rust
 - Mysql / Redis / MongoDB / Nginx / Docker
